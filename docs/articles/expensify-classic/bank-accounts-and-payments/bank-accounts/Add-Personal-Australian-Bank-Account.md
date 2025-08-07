@@ -1,5 +1,5 @@
 ---
-title: Add a Personal Australian Bank Account
+title: Add a Personal Australian Bank Accounts
 description: Receive AUD reimbursements from an Australian employer by adding your banking information
 keywords: [Expensify Classic, Australian bank account]
 ---
